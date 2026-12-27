@@ -1,0 +1,59 @@
+/* =====================================================
+   tryon.css  |  Owner: Member 4
+   Virtual try-on studio (upload box, garment preview, status line)
+   ===================================================== */
+
+.try-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 15px;
+}
+
+.upload-box {
+  border: 1.5px dashed #d6bfc7;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  background: #fcf7f8;
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+}
+
+.upload-box img {
+  max-height: 230px;
+  max-width: 100%;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.garment-preview {
+  background: #f4ebed;
+  border-radius: 16px;
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  text-align: center;
+}
+
+.garment-preview img {
+  height: 200px;
+  width: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.status {
+  font-size: 11px;
+  margin-top: 10px;
+  color: var(--sage-dark);
+}
+
+/* max-width:650px */
+@media (max-width:650px) {
+  .try-layout {
+    grid-template-columns: 1fr;
+  }
+}

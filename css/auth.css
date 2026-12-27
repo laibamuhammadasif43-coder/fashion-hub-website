@@ -1,0 +1,130 @@
+/* =====================================================
+   auth.css  |  Owner: Member 4
+   Account section: login and register tabs and forms
+   ===================================================== */
+
+.auth-section {
+  background: var(--white);
+}
+
+.auth-wrap {
+  max-width: 920px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: var(--paper);
+}
+
+.auth-art {
+  min-height: 480px;
+  position: relative;
+}
+
+.auth-art img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.auth-art:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg,rgba(28,25,22,.7),transparent 75%);
+}
+
+.auth-art-text {
+  position: absolute;
+  z-index: 1;
+  bottom: 28px;
+  left: 28px;
+  color: white;
+}
+
+.auth-art-text h3 {
+  font: 600 30px "Playfair Display",serif;
+  margin: 0;
+}
+
+.auth-forms {
+  padding: 36px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  background: #f0e6e8;
+  border-radius: 30px;
+  padding: 5px;
+  margin-bottom: 23px;
+}
+
+.tab {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  border-radius: 25px;
+  padding: 9px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.tab.active {
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 2px 8px #0000000c;
+}
+
+.auth-form {
+  display: none;
+}
+
+.auth-form.active {
+  display: block;
+}
+
+.auth-form h3 {
+  font: 600 29px "Playfair Display",serif;
+  margin: 0 0 5px;
+}
+
+.auth-form>p {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.auth-form .btn {
+  width: 100%;
+}
+
+.auth-msg {
+  font-size: 11px;
+  margin-top: 10px;
+  color: var(--sage-dark);
+}
+
+/* max-width:650px */
+@media (max-width:650px) {
+  .auth-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-art {
+    min-height: 220px;
+  }
+
+  .auth-forms {
+    padding: 25px;
+  }
+}
+
+/* Welcome page: the registration screen shown first */
+.welcome { position: fixed; inset: 0; z-index: 120; background: var(--paper); overflow: auto; display: none; }
+.welcome.show { display: block; }
+.welcome .auth-section { padding: 56px 0 40px; }
+.welcome-skip { position: fixed; top: 16px; right: 20px; z-index: 121; border: 1px solid var(--line); background: var(--white); border-radius: 999px; padding: 9px 16px; font-size: 12px; }

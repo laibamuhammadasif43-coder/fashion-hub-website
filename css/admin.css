@@ -1,0 +1,46 @@
+/* =====================================================
+   admin.css  |  Owner: Member 4
+   Admin dashboard statistics and tables
+   ===================================================== */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.stats div {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 11px;
+}
+
+.stats b {
+  display: block;
+  font-size: 17px;
+}
+
+.tbl {
+  overflow: auto;
+}
+
+.tbl table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.tbl td,
+.tbl th {
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+@media (max-width: 650px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

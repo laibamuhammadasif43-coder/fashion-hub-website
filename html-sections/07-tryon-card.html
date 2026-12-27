@@ -1,0 +1,8 @@
+<!-- 07-tryon-card.html | Owner: Member 4 -->
+<div class="ai-card"><span class="eyebrow">02 · Virtual try-on studio</span><h3>See the look, before the look.</h3><p>Upload a clear photo and choose an item to create a try-on request. This front-end preview shows your photo and selected garment; realistic garment fitting requires an AI try-on API.</p>
+<div class="field"><label for="userPhoto">Upload your photo</label><input type="file" id="userPhoto" accept="image/*"></div>
+<div class="field"><label for="garmentSelect">Choose a garment</label><select id="garmentSelect"></select></div>
+<div class="try-layout"><div class="upload-box" id="photoPreview"><div><i class="bi bi-person-bounding-box" style="font-size:30px;color:var(--sage)"></i><p class="hint">Your photo preview appears here</p></div></div><div class="garment-preview" id="garmentPreview"><span class="hint">Selected item preview</span></div></div>
+<button class="btn btn-sage" style="width:100%;margin-top:14px" id="tryOnBtn">Create try-on preview <i class="bi bi-magic"></i></button><div id="tryStatus" class="status" aria-live="polite"></div>
+<p class="hint">For production: send the image and product ID to a secure backend endpoint. Do not expose private API keys in browser code.</p></div>
+</div></div></section>
