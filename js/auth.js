@@ -70,3 +70,27 @@ document.getElementById("welcomeSkip").addEventListener("click", () => { session
 document.addEventListener("click", e => {
   if (e.target.closest('a[href="#account"]')) { e.preventDefault(); showWelcome(); }
 });
+// Password strength check on register form
+const regPassInput = document.getElementById("regPassword");
+const regMsg = document.getElementById("registerMessage");
+
+if (regPassInput && regMsg) {
+  regPassInput.addEventListener("input", () => {
+    const value = regPassInput.value;
+    if (!value) {
+      regMsg.textContent = "";
+      return;
+    }
+    let score = 0;
+    if (value.length >= 6) score++;
+    if (value.length >= 10) score++;
+    if (/[A-Z]/.test(value)) score++;
+    if (/[0-9]/.test(value)) score++;
+    if (/[^A-Za-z0-9]/.test(value)) score++;
+
+    if (score <= 2) regMsg.textContent = "Password strength: Weak";
+    else if (score <= 3) regMsg.textContent = "Password strength: Medium";
+    else regMsg.textContent = "Password strength: Strong";
+  });
+}
+
